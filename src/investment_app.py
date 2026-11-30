@@ -625,7 +625,7 @@ def run_full_analysis(
 ):
     tickers = list(ETFS.keys())
     data = yf.download(tickers, start="2012-01-01", auto_adjust=True, progress=False)["Close"]
-    monthly_returns = data.resample("M").ffill().pct_change().dropna()
+    monthly_returns = data.resample("ME").ffill().pct_change().dropna()
 
     def max_drawdown(series):
         cumulative = (1 + series).cumprod()
@@ -952,6 +952,17 @@ else:
 
     # ======================== SUMMARY & GOAL ======================
     elif page == "🎯 Summary & Goal":
+        risk_descriptions = {
+            "low": "Your portfolio is positioned conservatively, prioritizing stability.",
+            "medium": "Your portfolio balances growth potential with risk management.",
+            "high": "Your portfolio is positioned for higher growth potential, with greater market risk."
+        }
+
+        st.markdown(
+            f"Your target is **${target:,.0f}**. "
+            f"{risk_descriptions.get(risk.lower(), '')}"
+        )
+
         st.markdown("<div class='section-title'>Goal Progress Summary</div>", unsafe_allow_html=True)
 
         st.markdown(

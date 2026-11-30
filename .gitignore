@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Build / test artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Python packaging
+*.egg-info/
+.wheels/
+
+# Logs and temporary files
+*.log
+.DS_Store?
+
+# Project datasets not required by the current Streamlit app
+data/*.csv
+data/*.xlsx
+
+# Unused serialized encoder artifacts
+src/*.pkl
+
+# Unused legacy image artifacts
+/data/Graph.png
+/src/Graph.png
+/src/Target.jpg
