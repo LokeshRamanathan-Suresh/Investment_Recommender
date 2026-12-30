@@ -134,9 +134,6 @@ The repository includes the original Jupyter notebook for reference and developm
 - [User Needs](docs/USER_NEEDS.md)
 - [User Requirements](docs/USER_REQUIREMENTS.md)
 
-## Responsible Use
-
-Use this application for educational exploration only. Independently verify financial information and consult a qualified financial professional for personal investment decisions.
 ## Automated tests
 
 The project includes a repeatable unit-test suite for the ETF analysis pipeline, Random Forest output shape, risk/goal allocation behavior, and bootstrap Monte Carlo calculations. The tests use deterministic synthetic price data and do not contact Yahoo Finance. See [TESTING.md](TESTING.md) for setup, commands, test scope, and limitations. Passing tests verify software behavior for the tested inputs; they do not establish future-return prediction accuracy or investment suitability.
